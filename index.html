@@ -1,0 +1,237 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Little Surprise 💗</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{
+
+ margin:0;
+
+ background:#f5dce3;
+
+ color:#75434f;
+
+ font-family:Georgia,serif;
+
+ text-align:center;
+
+ overflow-x:hidden;
+
+}
+
+.page{
+
+ min-height:100vh;
+
+ padding:35px 18px;
+
+ background:linear-gradient(145deg,#fbe9ed,#eac1ce);
+
+}
+
+h1{font-size:35px;color:#713d4b;margin-top:40px}
+
+p{line-height:1.8}
+
+.heart{font-size:48px;margin:20px}
+
+.envelope{
+
+ margin:35px auto;
+
+ width:260px;height:170px;
+
+ background:#fff5f4;
+
+ border:2px solid #d89aa9;
+
+ border-radius:8px;
+
+ display:flex;align-items:center;
+
+ justify-content:center;
+
+ font-size:55px;
+
+ cursor:pointer;
+
+ box-shadow:0 8px 20px #b77c8c55;
+
+}
+
+button{
+
+ background:#b96d83;color:white;
+
+ border:0;border-radius:25px;
+
+ padding:13px 25px;font-size:16px;
+
+ cursor:pointer;margin:10px;
+
+}
+
+.card{
+
+ display:none;background:#fff9f7;
+
+ padding:25px;border-radius:18px;
+
+ max-width:500px;margin:20px auto;
+
+ box-shadow:0 5px 20px #9e687344;
+
+}
+
+.card p{font-size:17px}
+
+img{width:100%;border-radius:12px;margin:10px 0}
+
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+
+.photos img{height:160px;object-fit:cover}
+
+footer{padding:30px}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="page">
+
+<div class="heart">🎀 💗 🎀</div>
+
+<h1>You Got A Mail</h1>
+
+<p>A little surprise made with love...</p>
+
+<div class="envelope" onclick="openLetter()">💌</div>
+
+<button onclick="openLetter()">Click here to OPEN</button>
+
+<div class="card" id="letter">
+
+<h2>To Someone Special 💗</h2>
+
+<p>
+
+Hey beautiful,<br><br>
+
+I just wanted to remind you how special you are.
+
+You make ordinary days feel magical.
+
+I'm so grateful to have you in my life.
+
+Thank you for every smile and every beautiful memory.
+
+<br><br>
+
+You deserve all the happiness in the world.
+
+<br><br>
+
+I love you so much! ❤️
+
+</p>
+
+</div>
+
+<h2>Choose One 🎀</h2>
+
+<button onclick="show('memories')">🧸 Fav Pics</button>
+
+<button onclick="show('message')">💌 Message</button>
+
+<button onclick="show('song')">🎵 A Song</button>
+
+<div class="card" id="memories">
+
+<h2>Our Memories 📸</h2>
+
+<p>Add your favorite pictures here.</p>
+
+<div class="photos">
+
+<img src="https://placehold.co/300x350/f4d4df/885568?text=Your+Photo+1">
+
+<img src="https://placehold.co/300x350/f4d4df/885568?text=Your+Photo+2">
+
+<img src="https://placehold.co/300x350/f4d4df/885568?text=Your+Photo+3">
+
+<img src="https://placehold.co/300x350/f4d4df/885568?text=Your+Photo+4">
+
+</div>
+
+</div>
+
+<div class="card" id="message">
+
+<h2>A Special Message 💕</h2>
+
+<p>
+
+No matter what happens, never forget that you are precious,
+
+beautiful, and appreciated. I hope your days are always
+
+filled with happiness and love. ❤️
+
+</p>
+
+</div>
+
+<div class="card" id="song">
+
+<h2>Our Song 🎶</h2>
+
+<p>Add your favorite song here.</p>
+
+</div>
+
+<footer>
+
+Made with ❤️ just for you
+
+<br>Forever & Always 🎀
+
+</footer>
+
+</div>
+
+<script>
+
+function openLetter(){
+
+ document.getElementById('letter').style.display='block';
+
+}
+
+function show(id){
+
+ document.querySelectorAll('.card').forEach(c=>c.style.display='none');
+
+ document.getElementById(id).style.display='block';
+
+}
+
+</script>
+
+</body>
+
+</html>
